@@ -1,0 +1,122 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  background: hsl(225, 100%, 94%) url("./images/pattern-background-desktop.svg") top / 100% auto no-repeat;
+  color: hsl(223, 47%, 23%);
+  font-family: "Red Hat Display", sans-serif;
+  text-align: center;
+
+}
+
+.order-summary {
+  width: 100%;
+  max-width: 450px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: white;
+}
+
+.order-summary__illustration {
+  display: block;
+  width: 100%;
+}
+
+.order-summary__content {
+  padding: 40px 48px;
+
+  @media (max-width: 480px) {
+    padding: 32px 24px;
+  }
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: 28px;
+
+  @media (max-width: 480px) {
+    font-size: 24px;
+  }
+}
+
+.order-summary__content > p {
+  color: hsl(224, 23%, 55%);
+  line-height: 1.6;
+}
+
+.plan {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 24px 0;
+  padding: 16px;
+  border-radius: 12px;
+  background: hsl(225, 100%, 98%);
+  text-align: left;
+}
+
+.plan__details {
+  flex: 1;
+}
+
+.plan h2,
+.plan p {
+  margin: 0;
+  font-size: 16px;
+}
+
+.plan p {
+  margin-top: 4px;
+  color: hsl(224, 23%, 55%);
+}
+
+.plan__change {
+  color: hsl(245, 75%, 52%);
+  font-weight: 700;
+}
+
+.payment-button,
+.cancel-button {
+  text-decoration: none;
+  font-weight: 900;
+}
+
+.payment-button {
+  padding: 15px;
+  border-radius: 10px;
+  background: hsl(245, 75%, 52%);
+  color: white;
+}
+
+.payment-button:hover,
+.plan__change:hover {
+  opacity: 0.7;
+}
+
+.cancel-button {
+  margin-top: 24px;
+  color: hsl(224, 23%, 55%);
+}
+
+.cancel-button:hover {
+  color: hsl(223, 47%, 23%);
+}
+
+.attribution {
+  font-size: 11px;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
